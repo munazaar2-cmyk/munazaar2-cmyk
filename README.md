@@ -15,10 +15,14 @@ I'm a researcher and engineer interested in ml, ai and multi-model technologies
 
 ### Projects
 - More coming soon...
-## 📊 GitHub Stats
+## GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=munazaar2-cmyk&show_icons=true&theme=tokyonight)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=munazaar2-cmyk&layout=compact&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=munazaar2-cmyk&show_icons=true&theme=tokyonight&cache_seconds=100)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=munazaar2-cmyk&layout=compact&theme=tokyonight&cache_seconds=100)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=munazaar2-cmyk&theme=tokyonight)
+
+</div>)
