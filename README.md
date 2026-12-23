@@ -1,7 +1,6 @@
 # Hey, I'm Mrsigma 👋
 
-I'm a developer who enjoys building things, learning new technologies, and solving problems.
-
+I'm a researcher and engineer interested in ml, ai and multi-model technologies
 ### Languages & Tools
 - Python
 - NumPy
