@@ -1,8 +1,9 @@
-# Hey, I'm Mrsigma 👋
+# Hey, I'm  👋Munazar
 
 I'm a researcher and engineer interested in ml, ai and multi-model technologies
 ### Languages & Tools
 - Python
+- lang graph
 - NumPy
 - PyTorch
 - Git
