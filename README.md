@@ -15,7 +15,8 @@ I'm a researcher and engineer interested in ml, ai and multi-model technologies
 - Deep Learning
 
 ### Projects
-- More coming soon...
+- customer service bots
+- 
 ## GitHub Stats
 
 <div align="center">
